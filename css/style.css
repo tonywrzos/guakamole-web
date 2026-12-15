@@ -141,6 +141,13 @@ section { padding: clamp(3rem, 8vw, 5.5rem) 0; }
 .card:nth-child(3) .num { background: var(--sky); box-shadow: 0 3px 0 var(--sky-deep); }
 .card:nth-child(4) .num { background: var(--purple); box-shadow: 0 3px 0 #2a1f5c; }
 
+/* Trailer */
+.trailer { padding-bottom: 0; }
+.trailer video {
+  width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--brown);
+  border-radius: var(--radius); border: 3px solid #fff; box-shadow: var(--shadow);
+}
+
 /* Gallery: aspect-ratio boxes with object-fit: cover, so nothing is stretched */
 .band { background: linear-gradient(180deg, var(--cream), #ffe9c7); }
 .gallery { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); margin-top: 2rem; }
