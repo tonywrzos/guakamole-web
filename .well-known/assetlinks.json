@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "fr.keub.GuakaMole",
+      "sha256_cert_fingerprints": [
+        "68:1D:7F:F8:F9:7B:CA:EA:20:43:DA:2C:92:05:6F:4F:9F:A4:83:18:DF:25:73:AD:0B:30:C4:09:CF:06:88:75"
+      ]
+    }
+  }
+]
