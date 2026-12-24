@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Viens creuser avec moi sur GuakaMole !</title>
+  <meta name="description" content="Un ami t'invite à une bataille de taupes sur une mini-planète. Trois minutes, jusqu'à 10 joueurs.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#38b6ff">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GuakaMole">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Viens creuser avec moi sur GuakaMole !">
+  <meta property="og:description" content="Une bataille de taupes à 10 joueurs au plus sur une mini-planète. Trois minutes, un seul gagnant.">
+  <meta property="og:image" content="https://guakamole.app/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/Fredoka-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/i/invite.css">
+</head>
+<body>
+  <main class="invite">
+    <div class="wrap">
+      <div class="card">
+        <a href="/"><img class="logo" src="/assets/img/logo-360.webp" srcset="/assets/img/logo-360.webp 1x, /assets/img/logo-720.webp 2x" width="360" height="111" alt="GuakaMole"></a>
+        <h1 data-t="title">Un ami t'invite à creuser !</h1>
+        <p data-t="lead">Jusqu'à 10 taupes sur une mini-planète, trois minutes, le meilleur score gagne.</p>
+        <div class="code-box" id="code-box" hidden>
+          <p data-t="label">Le code de ton ami</p>
+          <strong class="code" id="code"></strong>
+          <button class="btn" type="button" id="copy" data-t="copy">Copier le code</button>
+          <p class="meta" id="hint" data-t="hint" style="margin-top: 1rem">Saisis-le dans le jeu après le tutoriel, ou dans Amis : vous pourrez jouer ensemble.</p>
+          <a class="meta" id="open" data-t="open" hidden>J'ai déjà le jeu</a>
+        </div>
+        <div class="stores">
+          <a class="btn" id="ios" data-soon="iosSoon" data-ready="iosReady" aria-disabled="true">Bientôt sur iOS</a>
+          <a class="btn green" id="android" data-soon="androidSoon" data-ready="androidReady" aria-disabled="true">Bientôt sur Android</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="/i/invite.js"></script>
+</body>
+</html>

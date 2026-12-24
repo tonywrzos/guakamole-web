@@ -1,0 +1,13 @@
+.invite { min-height: 100svh; padding: 2rem 0; display: grid; align-items: center; background: var(--sky) url("/assets/img/keyart-1920.webp") center / cover; }
+.invite .wrap { max-width: 30rem; }
+.invite .card { padding: 1.6rem 1.4rem; text-align: center; }
+.invite .logo { width: 220px; margin: 0 auto 1.2rem; }
+.invite h1 { font-size: clamp(1.7rem, 7vw, 2.3rem); margin-bottom: .5em; }
+.code-box { margin: 1.2rem 0; padding: 1rem; border-radius: var(--radius); background: #e8f6ff; }
+.code-box p { margin: 0; }
+.code { display: block; margin: .2rem 0 .8rem; font-family: var(--font); font-weight: 700; font-size: 2.8rem; line-height: 1.2; letter-spacing: .14em; text-indent: .14em; user-select: all; -webkit-user-select: all; }
+.code-box button { cursor: pointer; }
+#open { display: inline-block; margin-top: .8rem; padding: .4rem; text-decoration: underline; }
+.stores { display: grid; gap: 1rem; margin-top: 1.2rem; }
+.stores .btn { display: block; }
+[hidden] { display: none !important; }
