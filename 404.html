@@ -11,9 +11,23 @@
 <body>
   <header class="site-header solid"><div class="wrap"><a class="brand" href="/"><img src="/assets/img/logo-360.webp" width="360" height="111" alt="GuakaMole"></a></div></header>
   <main id="main" class="page"><div class="wrap center">
-    <h1>Oops, this tunnel is a dead end.</h1>
-    <p>The page you wanted does not exist.</p>
-    <p><a class="btn" href="/">Back to the surface</a></p>
+    <h1 data-t="title">Oops, this tunnel is a dead end.</h1>
+    <p data-t="lead">The page you wanted does not exist.</p>
+    <p><a class="btn" href="/" data-t="back">Back to the surface</a></p>
   </div></main>
+  <script>
+    const TEXTS = {
+      fr: { page: "Page introuvable", title: "Oups, cette galerie est une impasse.", lead: "La page que tu cherches n’existe pas.", back: "Remonter à la surface" },
+      es: { page: "Página no encontrada", title: "¡Uy! Este túnel no tiene salida.", lead: "La página que buscas no existe.", back: "Volver a la superficie" },
+      de: { page: "Seite nicht gefunden", title: "Ups, dieser Gang ist eine Sackgasse.", lead: "Die gesuchte Seite gibt es nicht.", back: "Zurück an die Oberfläche" }
+    };
+    const language = location.pathname.split("/")[1];
+    if (Object.hasOwn(TEXTS, language)) {
+      document.documentElement.lang = language;
+      document.title = `${TEXTS[language].page} | GuakaMole`;
+      for (const element of document.querySelectorAll("[data-t]")) element.textContent = TEXTS[language][element.dataset.t];
+      for (const link of document.querySelectorAll('a[href="/"]')) link.href = `/${language}/`;
+    }
+  </script>
 </body>
 </html>

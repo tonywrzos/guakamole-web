@@ -8,6 +8,7 @@ const TEXTS = {
 const language = (navigator.languages || [navigator.language]).map(tag => tag.slice(0, 2).toLowerCase()).find(tag => TEXTS[tag]) || "en";
 const texts = TEXTS[language];
 document.documentElement.lang = language;
+document.querySelector(".logo").parentElement.href = language === "en" ? "/" : `/${language}/`;
 for (const element of document.querySelectorAll("[data-t]")) {
   element.textContent = texts[element.dataset.t];
 }

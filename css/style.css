@@ -83,6 +83,25 @@ p { margin: 0 0 1em; }
 }
 .nav a:hover, .nav a[aria-current="page"] { background: var(--orange); color: #fff; }
 
+/* Language menu */
+.lang { position: relative; margin: 0; padding: 0; background: none; border-radius: 0; box-shadow: none; }
+.lang summary {
+  display: flex; align-items: center; gap: .4rem; list-style: none;
+  font-size: 1.0625rem; color: #fff; padding: .45rem .9rem; border-radius: 999px;
+  background: rgba(59, 34, 20, .35); backdrop-filter: blur(6px);
+}
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary:hover, .lang[open] summary { background: var(--orange); color: #fff; }
+.lang ul {
+  position: absolute; right: 0; top: calc(100% + .4rem); z-index: 30;
+  display: grid; gap: .25rem; min-width: 10rem; margin: 0; padding: .5rem; list-style: none;
+  background: var(--sky-deep); border: 3px solid #fff; border-radius: var(--radius); box-shadow: var(--shadow);
+}
+.lang li { margin: 0; }
+.lang li a { display: block; background: none; backdrop-filter: none; }
+.lang li a[aria-current="true"] { background: rgba(255, 255, 255, .22); }
+.lang li a:hover { background: var(--orange); }
+
 /* Hero: fixed-ratio-safe, never stretched (object-fit: cover) */
 section.hero { padding: 0; }
 .hero {
@@ -158,7 +177,7 @@ section { padding: clamp(3rem, 8vw, 5.5rem) 0; }
 /* Legal / content pages */
 .page { padding: 3rem 0 4rem; }
 .page .wrap { max-width: 46rem; }
-.page h1 { font-size: clamp(2rem, 5vw, 2.8rem); color: var(--brown); }
+.page h1 { font-size: clamp(2rem, 5vw, 2.8rem); color: var(--brown); overflow-wrap: break-word; hyphens: auto; }
 .page h2 { font-size: 1.5rem; margin-top: 2.2rem; color: var(--brown); }
 .page h3 { margin-top: 1.4rem; }
 .page ul { padding-left: 1.3rem; }
@@ -195,7 +214,9 @@ details[open] summary { color: var(--orange-deep); }
 @media (max-width: 560px) {
   .hero { min-height: 88svh; }
   .hero-inner { padding-top: 6.5rem; }
-  .nav a { padding: .4rem .7rem; font-size: .95rem; }
+  .nav { justify-content: flex-end; }
+  .nav a, .lang summary { padding: .4rem .7rem; font-size: .95rem; }
+  .lang li a { padding: .55rem .9rem; font-size: 1.05rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
